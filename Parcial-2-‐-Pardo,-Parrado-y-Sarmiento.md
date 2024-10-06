@@ -26,7 +26,28 @@ En este sistema, estamos gestionando el flujo de agua en un entorno que involucr
 
 * Motor para Apertura de Puerta B: Similar al motor de la puerta A, este motor controla la apertura de la puerta en el canal B. Funciona bajo las mismas condiciones lógicas.
 
-***Lógica del Sistema
+**Lógica del Sistema**
+
 La lógica del sistema implica una toma de decisiones basada en la información proporcionada por los sensores de los surcos A y B, el nivel del río y la intervención manual a través del botón de acción. Solo cuando las condiciones sean apropiadas y el nivel de agua sea seguro, los motores para abrir las puertas A y B se activarán. Esto evita situaciones de riesgo como inundaciones o flujos descontrolados en caso de que el nivel del río sea bajo o no se detecte agua en los surcos.
 
 Este análisis permite optimizar el control del flujo de agua en base a las condiciones ambientales y la supervisión humana, garantizando seguridad y eficiencia.
+
+**Desarrollo del Sistema**
+
+Para el control de las compuertas que regulan el flujo de agua según el nivel del río, se diseñó y programó un diagrama Ladder en el software OpenPLC. Este enfoque permitió implementar de manera clara y eficiente la lógica de control basada en las entradas y salidas del sistema.
+
+**Diseño del Diagrama Ladder**
+
+En el diseño del diagrama Ladder, se consideraron tanto las variables de entrada y salida previamente definidas como el uso de variables internas para gestionar la lógica de control.
+Se implementaron variables internas, tales como:
+
+Variables de control de temporización: Estas variables internas gestionaron el tiempo que los motores permanecen encendidos al abrir o cerrar las compuertas.
+Variables de estado: Controlaron las condiciones lógicas para verificar si los sensores de los surcos y el nivel del río cumplían con los requisitos para activar las compuertas.
+
+**Implementación de Temporizadores**
+
+Para asegurar que los motores de las puertas funcionaran por un tiempo determinado y no de manera indefinida, se empleó un Timer de tipo TP (Temporizador de Pulso). Este temporizador tiene dos entradas principales:
+
+IN: La condición que activa el temporizador, en este caso, vinculada al Botón de Acción o a la señal proveniente del sensor de nivel del río.
+TP: Define el tiempo durante el cual los motores deben funcionar para abrir o cerrar las compuertas, asegurando que estas operaciones se realicen de manera controlada.
+El temporizador TP se configuró para generar un pulso que activara los motores durante el tiempo establecido. Si durante ese tiempo no se cumplen las condiciones (por ejemplo, el nivel del río baja o los surcos no detectan agua), el sistema detiene el funcionamiento de los motores automáticamente al expirar el tiempo.
