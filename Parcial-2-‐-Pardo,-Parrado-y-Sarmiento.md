@@ -1,0 +1,27 @@
+# Parcial 2 - Automatización
+
+Juan Sebastian Pardo, Juan Manuel Parddao y Juanita Sarmiento
+
+AgroSurcos S.A., una empresa agrícola líder en el municipio de Chía, enfrenta el desafío de garantizar la sostenibilidad de sus operaciones en un contexto de creciente escasez hídrica. Actualmente, el proceso de riego por surcos, esencial para el cultivo de hortalizas, se basa en un sistema manual que presenta limitaciones en términos de eficiencia y precisión.
+
+Ante este panorama, AgroSurcos S.A. ha encomendado a nuestro equipo la tarea de diseñar e implementar un sistema de riego automatizado. El objetivo principal es optimizar el uso del agua, reduciendo el consumo en un 20% y mejorando la eficiencia del proceso. A través de la integración de PLC, sensores y actuadores, se busca lograr un control preciso del flujo de agua, garantizando que los cultivos reciban la cantidad exacta requerida en cada momento.
+
+Este informe técnico detalla el diseño, implementación y puesta en marcha de la solución automatizada, incluyendo la selección de componentes, la programación del PLC en lenguaje LADDER y el desarrollo de una interfaz HMI intuitiva en CODESYS. Además, se presentan los resultados obtenidos en términos de ahorro de agua, aumento de la productividad y mejora de la calidad de los cultivos.
+
+## Diseño
+### Análisis del problema
+En este sistema, estamos gestionando el flujo de agua en un entorno que involucra el nivel de un río y la apertura/cierre de puertas controladas por motores. El sistema cuenta con 4 entradas y 2 salidas, las cuales interactúan para asegurar que las puertas se abran o cierren de manera adecuada según las condiciones del entorno. A continuación, detallamos las entradas y salidas del sistema:
+
+**Entradas**
+* Botón de Acción: Es la entrada manual que permite al operador iniciar el proceso. Este botón funciona como una señal de activación que puede desencadenar el ciclo de control del sistema.
+
+* Sensor de Surco A: Detecta si el agua ha alcanzado un cierto nivel en un surco. Este sensor ayuda a determinar si es necesario abrir o cerrar las puertas para controlar el flujo de agua.
+
+* Sensor de Surco B: El sensor del surco B tiene una función similar al sensor A, pero está ubicado en otro surco del sistema. Detecta la presencia o ausencia de agua en ese área. La comparación entre los sensores A y B puede ser utilizada para realizar ajustes en las puertas y asegurar que el agua se distribuya de manera equilibrada entre ambos surcos.
+
+* Nivel del Río: El sensor de nivel del río es una entrada clave en el sistema. Si el sensor se encuentra activado, se permite la operación del sistema de compuertas, mientras que si el nivel es inferior, se evita la operación para proteger el sistema y asegurar un flujo adecuado.
+
+**Salidas**
+* Motor para Apertura de Puerta A: Este motor controla la apertura de la puerta en el canal A. Si las condiciones lo permiten, es decir, si el nivel del río es suficiente y el sensor de surco esta desactivado, el motor se activará para abrir la puerta. Su operación está condicionada por las entradas descritas anteriormente, lo que garantiza que la puerta solo se abra cuando es seguro y necesario.
+
+* Motor para Apertura de Puerta B: Similar al motor de la puerta A, este motor controla la apertura de la puerta en el canal B. Funciona bajo las mismas condiciones lógicas.
