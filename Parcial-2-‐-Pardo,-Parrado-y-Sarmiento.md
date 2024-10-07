@@ -55,3 +55,7 @@ El temporizador TP se configuró para generar un pulso que activara los motores 
 ## HMI en CoDeSys
 
 Posteriormente, esta lógica fue integrada en un HMI (Human-Machine Interface), donde se implementaron elementos gráficos como indicadores de luz, botones y interruptores de palanca. Estos componentes permitieron una simulación interactiva del sistema, demostrando el funcionamiento del control de las compuertas y el comportamiento de los motores, brindando una interfaz visual intuitiva para el monitoreo y operación del sistema.
+
+![image](https://github.com/user-attachments/assets/6535f348-bd0d-499d-a38b-ddf6697940ac)
+
+
