@@ -1,7 +1,7 @@
 # Integrantes
 * Juan Sebastián Pardo Parra - Ingeniería Informática - 242707 
-* Juanita Sarmiento Cortez - Ingeniería Informática - CODIGO
-* Juan Manuel Parrado Gomez - Ingeniería Informática - CODIGO
+* Juanita Sarmiento Cortes - Ingeniería Informática - 244029
+* Juan Manuel Parrado Gomez - Ingeniería Informática - 236761
 # Introducción
 AgroSurcos S.A., una empresa agrícola líder en el municipio de Chía, enfrenta el desafío de garantizar la sostenibilidad de sus operaciones en un contexto de creciente escasez hídrica. Actualmente, el proceso de riego por surcos, esencial para el cultivo de hortalizas, se basa en un sistema manual que presenta limitaciones en términos de eficiencia y precisión.
 
