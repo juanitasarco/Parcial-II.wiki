@@ -1,5 +1,4 @@
-## Diseño
-### Análisis del problema
+## Análisis del problema
 En este sistema, estamos gestionando el flujo de agua en un entorno que involucra el nivel de un río y la apertura/cierre de puertas controladas por motores. El sistema cuenta con 4 entradas y 2 salidas, las cuales interactúan para asegurar que las puertas se abran o cierren de manera adecuada según las condiciones del entorno. A continuación, detallamos las entradas y salidas del sistema:
 
 **Entradas**
@@ -16,17 +15,17 @@ En este sistema, estamos gestionando el flujo de agua en un entorno que involucr
 
 * Motor para Apertura de compuerta B: Similar al motor de la puerta A, este motor controla la apertura de la puerta en el canal B. Funciona bajo las mismas condiciones lógicas.
 
-### Lógica del Sistema
+## Lógica del Sistema
 
 La lógica del sistema implica una toma de decisiones basada en la información proporcionada por los sensores de los surcos A y B, el nivel del río y la intervención manual a través del botón de acción. Solo cuando las condiciones sean apropiadas y el nivel de agua sea seguro, los motores para abrir las puertas A y B se activarán. Esto evita situaciones de riesgo como inundaciones o flujos descontrolados en caso de que el nivel del río sea bajo o no se detecte agua en los surcos.
 
 Este análisis permite optimizar el control del flujo de agua en base a las condiciones ambientales y la supervisión humana, garantizando seguridad y eficiencia.
 
-## Desarrollo del Sistema
+# Desarrollo del Sistema
 
 Para el control de las compuertas que regulan el flujo de agua según el nivel del río, se diseñó y programó un diagrama Ladder en el software OpenPLC. Este enfoque permitió implementar de manera clara y eficiente la lógica de control basada en las entradas y salidas del sistema.
 
-### Diseño del Diagrama Ladder en OpenPLC y en CoDeSys
+## Diseño del Diagrama Ladder en OpenPLC y en CoDeSys
 
 En el diseño del diagrama Ladder, se consideraron tanto las variables de entrada y salida previamente definidas como el uso de variables internas para gestionar la lógica de control.
 Se implementaron variables internas, tales como:
