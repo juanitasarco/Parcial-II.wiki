@@ -1,9 +1,3 @@
-# Parcial 2 - Automatización
-
-Juan Sebastian Pardo, Juan Manuel Parddao y Juanita Sarmiento
-
-
-
 ## Diseño
 ### Análisis del problema
 En este sistema, estamos gestionando el flujo de agua en un entorno que involucra el nivel de un río y la apertura/cierre de puertas controladas por motores. El sistema cuenta con 4 entradas y 2 salidas, las cuales interactúan para asegurar que las puertas se abran o cierren de manera adecuada según las condiciones del entorno. A continuación, detallamos las entradas y salidas del sistema:
